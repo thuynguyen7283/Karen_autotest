@@ -1,0 +1,14 @@
+{
+  "name": "playwright-bdd-ts",
+  "version": "1.0.1",
+  "private": true,
+  "scripts": {
+    "test:bdd": "cucumber-js --require-module ts-node/register --require steps/**/*.ts --publish-quiet"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@cucumber/cucumber": "^11.0.0"
+  }
+}
